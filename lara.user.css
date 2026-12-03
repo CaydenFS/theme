@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Lara Theme Dark
 @namespace   Fiber State
-@version     1.6.18
+@version     1.6.19
 @homepageURL https://billing.fiberstate.com
 @updateURL   https://cdn.jsdelivr.net/gh/CaydenFS/theme@main/lara.user.css
 @license     CC-BY-SA-4.0
@@ -106,25 +106,28 @@
         color: #c3c3c3;
     }
 
-      .dropdown-menu {
+    ul.dropdown-menu,
+    .btn-group.open ul.dropdown-menu,
+    .dropdown-menu {
         background-color: #2d2d2d !important;
         border: 1px solid #48484894 !important;
         box-shadow: 0 6px 12px rgba(0,0,0,.35) !important;
     }
+    ul.dropdown-menu > li > a,
     .dropdown-menu > li > a {
         color: #e8e8e8 !important;
         transition: 0.15s all ease-in-out !important;
     }
+    ul.dropdown-menu > li > a:hover,
+    ul.dropdown-menu > li > a:focus,
     .dropdown-menu > li > a:hover,
     .dropdown-menu > li > a:focus {
         background-color: var(--maincolor) !important;
         color: #ffffff !important;
     }
+    ul.dropdown-menu .divider,
     .dropdown-menu .divider {
         background-color: #48484894 !important;
-    }
-    .dropdown-header {
-        color: #c3c3c3 !important;
     }
     
     .main-footer {
