@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Lara Theme Dark
 @namespace   Fiber State
-@version     1.6.20
+@version     1.6.21
 @homepageURL https://billing.fiberstate.com
 @updateURL   https://cdn.jsdelivr.net/gh/CaydenFS/theme@main/lara.user.css
 @license     CC-BY-SA-4.0
@@ -1097,6 +1097,18 @@
     }
     table.clientssummarystats tr.altrow td {
         background-color: #272727;
+    }
+      .dropdown-menu.icons-list > li > a .icons-list-name {
+        color: #e8e8e8 !important;
+    }
+    .dropdown-menu.icons-list > li > a:hover .icons-list-name {
+        color: #ffffff !important;
+    }
+    .dropdown-menu.icons-list > li > a .icons-list-icon {
+        color: var(--maincolorlighter) !important;
+    }
+    .dropdown-menu.icons-list > li > a:hover {
+        background-color: #383838 !important;
     }
     .clientsummaryactions {
         float: right;
