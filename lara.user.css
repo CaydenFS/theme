@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Lara Theme Dark
 @namespace   Fiber State
-@version     1.6.23
+@version     1.6.24
 @homepageURL https://billing.fiberstate.com
 @updateURL   https://cdn.jsdelivr.net/gh/CaydenFS/theme@main/lara.user.css
 @license     CC-BY-SA-4.0
@@ -228,7 +228,23 @@
         color: #fff;
         background-color: #2d2d2d;
     }
-    
+    .daterangepicker select.hourselect,
+    .daterangepicker select.minuteselect,
+    .daterangepicker select.ampmselect,
+    .daterangepicker select.secondselect {
+        background: #2d2d2d !important;
+        color: #e8e8e8 !important;
+        border: 1px solid #48484894 !important;
+    }
+    .daterangepicker select.hourselect option,
+    .daterangepicker select.minuteselect option,
+    .daterangepicker select.ampmselect option {
+        background-color: #2d2d2d !important;
+        color: #e8e8e8 !important;
+    }
+    .daterangepicker .calendar-time {
+        color: #e8e8e8 !important;
+    }
     input.btn.btn-warning:hover {
         background-color: var(--maincolorlighter);
     }
