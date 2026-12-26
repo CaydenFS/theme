@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Lara Theme Dark
 @namespace   Fiber State
-@version     1.6.22
+@version     1.6.23
 @homepageURL https://billing.fiberstate.com
 @updateURL   https://cdn.jsdelivr.net/gh/CaydenFS/theme@main/lara.user.css
 @license     CC-BY-SA-4.0
@@ -2113,6 +2113,17 @@
     #ticketScheduledActions label,
     #ticketScheduledActions .col-sm-4,
     #ticketScheduledActions .col-sm-8 {
+        color: #e8e8e8 !important;
+    }
+    #ticketScheduledActions .scheduled-actions-dropdown,
+    #ticketScheduledActions select.scheduled-actions-dropdown,
+    #ticketScheduledActions .select-scheduled-actions-when-to-action {
+        background-color: #2d2d2d !important;
+        color: #e8e8e8 !important;
+        border-color: #48484894 !important;
+    }
+    #ticketScheduledActions .scheduled-actions-dropdown option {
+        background-color: #2d2d2d !important;
         color: #e8e8e8 !important;
     }
 }
